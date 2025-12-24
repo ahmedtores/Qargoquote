@@ -1,0 +1,37 @@
+{
+  "files": {
+    "main.css": "./static/css/main.ff4ae7a8.css",
+    "main.js": "./static/js/main.004b055c.js",
+    "static/media/pic2.png": "./static/media/pic2.0b6c34cfd5f7af341217.png",
+    "static/media/pic1.png": "./static/media/pic1.b33f47834b0d607ecd96.png",
+    "static/media/logo1.png": "./static/media/logo1.bc80590559dc5802f9da.png",
+    "static/media/GetStarted.png": "./static/media/GetStarted.cd7ce613d42bb5a17cb9.png",
+    "static/media/comp.png": "./static/media/comp.ed53aed5fd16da383239.png",
+    "static/media/think.png": "./static/media/think.0e7d66ddd32a3fff4b22.png",
+    "static/media/like.png": "./static/media/like.0455db26ebeeb0e6495d.png",
+    "static/media/main2.png": "./static/media/main2.e2a78e25201d1e0a0f74.png",
+    "static/media/main.png": "./static/media/main.57eeee9bf8149911c1f3.png",
+    "static/media/logo2.png": "./static/media/logo2.ad1433f7addfac6958ce.png",
+    "static/media/pic3.png": "./static/media/pic3.71fa92b455e05c29b1f4.png",
+    "static/media/q-ezgif.com.gif": "./static/media/q-ezgif.com.b3e3adaa7c69f40c7d8f.gif",
+    "static/media/mainarabic.png": "./static/media/mainarabic.3c9846609a537346a78d.png",
+    "static/media/mainarabic2.png": "./static/media/mainarabic2.b4ad92fc65708bf6847f.png",
+    "static/media/ex1.png": "./static/media/ex1.4f3b0f6b57d9ef22b4fc.png",
+    "static/media/second2.png": "./static/media/second2.d9003221813f55ea617d.png",
+    "static/media/logistic.svg": "./static/media/logistic.514d581380adc52e4da6ab6865a40649.svg",
+    "static/media/logo3.png": "./static/media/logo3.8c7784a29c6518b18dc4.png",
+    "static/media/qq.png": "./static/media/qq.4920e070036f2896e0cb.png",
+    "static/media/Avenir Next LT Pro Demi.otf": "./static/media/Avenir Next LT Pro Demi.2a0cec709a4166a967dc.otf",
+    "static/media/q.png": "./static/media/q.53d2ad92ee28c58c4217.png",
+    "static/media/Algeria-Light.ttf.ttf": "./static/media/Algeria-Light.ttf.f764917e25cfc4c91fdb.ttf",
+    "static/media/ex2.jpg": "./static/media/ex2.b8235c3832706bc99cfd.jpg",
+    "static/media/like2.jpg": "./static/media/like2.d49cbbd4cbf74fc7cf56.jpg",
+    "index.html": "./index.html",
+    "main.ff4ae7a8.css.map": "./static/css/main.ff4ae7a8.css.map",
+    "main.004b055c.js.map": "./static/js/main.004b055c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ff4ae7a8.css",
+    "static/js/main.004b055c.js"
+  ]
+}
